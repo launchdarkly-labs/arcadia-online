@@ -2,6 +2,8 @@
 
 **Live demo:** [arcadia-online.pages.dev](https://arcadia-online.pages.dev/)
 
+![Arcadia Online title screen](docs/preview.png)
+
 A small, fictional sci-fi lobby you can open in a browser. Players wander an isometric hall, queue at glowing server pods, and get grouped into matches. A **New matchmaking update** toggle shortens the queue and sends some of them to a far region, where their ping turns red and the latency trace spikes.
 
 It is a visual for a developer blog post about releasing a change. There is no game backend, no telemetry, and no feature-flag SDK. Nothing on screen is real operational data.
