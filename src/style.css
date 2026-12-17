@@ -1,0 +1,79 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #07061a;
+  color: #f4f7ff;
+  overflow: hidden;
+}
+
+#game {
+  position: fixed;
+  inset: 0;
+}
+
+#game canvas {
+  display: block;
+  touch-action: none;
+}
+
+#boot {
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(255, 43, 214, 0.16), transparent 42%),
+    radial-gradient(ellipse at 80% 10%, rgba(62, 224, 255, 0.12), transparent 36%),
+    #07061a;
+  transition: opacity 280ms ease;
+}
+
+#boot.hide {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#boot .mark {
+  margin: 0;
+  font-family: 'Chakra Petch', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  font-size: 28px;
+}
+
+#boot .mark span {
+  color: #ff4ad8;
+}
+
+#disclaimer {
+  position: fixed;
+  z-index: 4;
+  left: 50%;
+  bottom: max(8px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  margin: 0;
+  max-width: calc(100vw - 20px);
+  box-sizing: border-box;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(4, 6, 20, 0.72);
+  border: 1px solid rgba(62, 224, 255, 0.28);
+  color: rgba(232, 236, 255, 0.84);
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-align: center;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+@media (max-width: 720px) {
+  #disclaimer {
+    white-space: normal;
+    line-height: 1.25;
+    font-size: 11px;
+  }
+}
